@@ -5,15 +5,15 @@
     "latest_nav_date": "2026-12-03",
     "latest_nav": 7.533
   },
-  "last_sent_date": "2026-12-14",
-  "last_sent_at": "2026-12-14T07:46:08+08:00",
+  "last_sent_date": "2026-12-15",
+  "last_sent_at": "2026-12-15T13:03:31+08:00",
   "fund_codes": [
     "270042"
   ],
   "morning": {
-    "date": "2026-12-14",
-    "sent_at": "2026-12-14T07:46:08+08:00",
-    "latest_nav_date": "2026-12-10",
-    "latest_nav": 7.0882
+    "date": "2026-12-15",
+    "sent_at": "2026-12-15T13:03:31+08:00",
+    "latest_nav_date": "2026-12-11",
+    "latest_nav": 7.1816
   }
 }
