@@ -1,12 +1,12 @@
 {
   "afternoon": {
-    "date": "2026-12-17",
-    "sent_at": "2026-12-17T17:44:32+08:00",
-    "latest_nav_date": "2026-12-15",
-    "latest_nav": 7.0204
+    "date": "2026-12-18",
+    "sent_at": "2026-12-18T17:30:24+08:00",
+    "latest_nav_date": "2026-12-16",
+    "latest_nav": 7.1613
   },
-  "last_sent_date": "2026-12-17",
-  "last_sent_at": "2026-12-17T17:44:32+08:00",
+  "last_sent_date": "2026-12-18",
+  "last_sent_at": "2026-12-18T17:30:24+08:00",
   "fund_codes": [
     "270042"
   ],
